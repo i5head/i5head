@@ -38,7 +38,7 @@ I'm expanding my programming skills through coursework in neuroinformatics and a
 ## Socials
 
 [![GitHub](https://img.shields.io/badge/GitHub-i5head-24292f?logo=github&logoColor=white)](https://github.com/i5head)
-[Connect with me on LinkedIn](https://www.linkedin.com/in/andrin-horlacher-1ba67640a/)
+[![Connect with me on LinkedIn](https://img.shields.io/badge/Connect%20with%20me-LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/andrin-horlacher-1ba67640a/)
 
 ## GitHub stats
 
