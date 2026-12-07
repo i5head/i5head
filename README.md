@@ -33,6 +33,9 @@ I'm expanding my programming skills through coursework in neuroinformatics and a
   <a href="https://numpy.org/" title="NumPy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" width="36" height="36" alt="NumPy"></a>
   <a href="https://matplotlib.org/" title="Matplotlib"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" width="36" height="36" alt="Matplotlib"></a>
   <a href="https://jupyter.org/" title="Jupyter"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jupyter/jupyter-original.svg" width="36" height="36" alt="Jupyter"></a>
+  <a href="https://keras.io/" title="Keras"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/keras/keras-original.svg" width="36" height="36" alt="Keras"></a>
+  <a href="https://www.tensorflow.org/" title="TensorFlow"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tensorflow/tensorflow-original.svg" width="36" height="36" alt="TensorFlow"></a>
+  <a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="36" height="36" alt="Git"></a>
 </p>
 
 ## Socials
